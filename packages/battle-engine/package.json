@@ -1,0 +1,19 @@
+{
+  "name": "@ai-arena/battle-engine",
+  "version": "0.1.0",
+  "private": true,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "node --test dist/**/*.test.js",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@ai-arena/shared-types": "*"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0"
+  }
+}
