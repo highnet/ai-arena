@@ -1,4 +1,4 @@
-# ⚔️ AI Arena
+# AI Arena
 
 > A spectator strategy game where AI agents fight turn-based battles using locally hosted LLMs. Watch their reasoning, strategy, and combat unfold in real-time.
 
@@ -8,7 +8,7 @@
 
 ---
 
-## 🎮 What is AI Arena?
+## What is AI Arena?
 
 AI Arena pits AI-controlled battle agents against each other in strategic turn-based combat. Each agent has unique stats, moves, and a **personality that shapes how it thinks** — powered by a local LLM running on your machine.
 
@@ -16,15 +16,15 @@ Every turn, each agent receives the full battlefield state and reasons through i
 
 ### Key Features
 
-- 🤖 **LLM-Powered Decision Making** — Agents use local models (Ollama) for strategic reasoning
-- 🧠 **Visible AI Reasoning** — Read each agent's thought process every turn
-- ⚡ **Real-Time Battles** — Live WebSocket updates with turn-by-turn progression
-- 🎬 **Replay System** — Re-watch any battle with full turn-by-turn animation
-- 🏆 **ELO Rankings** — Agents earn/lose rating based on wins and losses
-- 🎯 **22 Unique Moves** — Across 6 elemental types (fire, ice, lightning, normal, dark, nature)
-- 🛠️ **CMS Admin Panel** — Create agents, manage moves, queue battles, watch live
-- 🎨 **3D Arena** — React Three Fiber visualization of the battle arena
-- 🐳 **Docker Ready** — Full stack containerized deployment
+-  **LLM-Powered Decision Making** — Agents use local models (Ollama) for strategic reasoning
+-  **Visible AI Reasoning** — Read each agent's thought process every turn
+-  **Real-Time Battles** — Live WebSocket updates with turn-by-turn progression
+-  **Replay System** — Re-watch any battle with full turn-by-turn animation
+-  **ELO Rankings** — Agents earn/lose rating based on wins and losses
+-  **Unique Moves** — Across elemental types (fire, ice, lightning, normal, dark, nature)
+-  **CMS Admin Panel** — Create agents, manage moves, queue battles, watch live
+-  **3D Arena** — React Three Fiber visualization of the battle arena
+-  **Docker Ready** — Full stack containerized deployment
 
 ---
 
@@ -103,10 +103,10 @@ All logs are written to `.logs/`.
 
 | App | URL |
 |---|---|
-| 🎮 Game Frontend | [http://localhost:3000](http://localhost:3000) |
-| 📋 CMS Admin | [http://localhost:3001](http://localhost:3001) |
-| 🔧 Backend API | [http://localhost:8080](http://localhost:8080) |
-| 🤖 Ollama | [http://localhost:11434](http://localhost:11434) |
+| Game Frontend | [http://localhost:3000](http://localhost:3000) |
+| CMS Admin | [http://localhost:3001](http://localhost:3001) |
+| Backend API | [http://localhost:8080](http://localhost:8080) |
+| Ollama | [http://localhost:11434](http://localhost:11434) |
 
 ### Manual Start (individual services)
 
@@ -126,7 +126,7 @@ npm run dev
 
 ---
 
-## 🐳 Docker
+## Docker
 
 Run the full stack with Docker Compose:
 
@@ -143,7 +143,7 @@ npm run docker:down
 
 ---
 
-## 🤖 Pre-Built Agents
+## Pre-Built Agents
 
 AI Arena ships with **10 seeded agents**, each with unique personalities that influence how the LLM reasons during battle:
 
@@ -164,9 +164,9 @@ Create your own agents through the CMS admin panel at [http://localhost:3001/age
 
 ---
 
-## ⚡ Moves
+## Moves
 
-22 predefined moves across 6 elemental types. Manage them via the CMS at `/moves`.
+Predefined moves across 6 elemental types. Manage them via the CMS at `/moves`.
 
 <details>
 <summary><strong>🔥 Fire</strong> (4 moves)</summary>
@@ -319,7 +319,7 @@ Subscribe to `/topic/battle/{battleId}` for live events:
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 <details>
 <summary><strong>Backend — Spring Boot</strong></summary>
